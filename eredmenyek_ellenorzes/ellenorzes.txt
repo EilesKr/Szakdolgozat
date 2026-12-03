@@ -1,0 +1,25 @@
+1) H1 – lineáris modell és véletlen erdő a következő szezonon, a korábbiakon becsülve (R²)
+ Szezon   N  R2 lineáris  R2 véletlen erdő
+2023/24 104        0.757             0.700
+2024/25 102        0.763             0.732
+2025/26 111        0.670             0.680
+ Együtt 317        0.735             0.704
+   Az M3 R²-e a teljes mintán: 0.782
+   2025/26: a korábbi szezonokon becsült lineáris modell átlagos eltérése (tényleges a becsülthöz képest): +20.9%
+2) H2 – tényleges átigazolási díjak
+   Tényleges díjak: 50 átigazolás; díj / Transfermarkt-érték mediánja: 1.20
+   díj / Transfermarkt-érték mediánja a modell szerinti harmadokban:
+             size  median
+harmad                   
+alulárazott    17    1.28
+középső        16    1.26
+túlárazott     17    1.09
+   ln(díj) = a + b1 × ln(TM-érték) + b2 × eltérés: b1 = 0.998, b2 = -0.165 (p = 0.058)
+
+3) H3 – az FA öt sávja (viszonyítás: 1–10. hely; N = 254)
+FA-sáv  N  Játékos  Különbség az 1-10. helyhez (%)     p
+ 11-20 32       17                           0.703 0.931
+ 21-30 37       22                          -0.372 0.969
+ 31-50 52       31                           1.027 0.875
+   51+ 47       25                         -15.445 0.056
+   Fő modell (FIFA top 20): +5.6% (p = 0.319)

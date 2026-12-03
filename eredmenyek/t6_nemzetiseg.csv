@@ -1,0 +1,6 @@
+Specifikáció,Együttható,Különbség (%),p-érték,95% KI (%),N
+Alapmodell (M3): FIFA top 20 nemzet,0.054,5.6,0.319,-5.1 – 17.5,422
+FIFA top 10 nemzet,0.042,4.3,0.422,-5.8 – 15.5,422
+FIFA-helyezés logaritmusa,-0.021,-2.1,0.33,-6.2 – 2.2,422
+Angol játékosok nélkül: top 20,0.065,6.7,0.296,-5.5 – 20.5,298
+Erling Haaland nélkül: top 20,0.066,6.8,0.234,-4.2 – 19.1,418

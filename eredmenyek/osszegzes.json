@@ -1,0 +1,189 @@
+{
+  "n": 422,
+  "jatekosok": 206,
+  "top20_arany": 0.678,
+  "angol_n": 124,
+  "orszagok": 51,
+  "r2": {
+    "M1": 0.32,
+    "M2": 0.653,
+    "M3": 0.782
+  },
+  "r2_adj": {
+    "M1": 0.307,
+    "M2": 0.648,
+    "M3": 0.775
+  },
+  "r2_csak_szezon": 0.005,
+  "M3_hatas_szazalek": {
+    "meccs": 0.6,
+    "npg": 3.5,
+    "golpassz": 1.3,
+    "npxg": 0.9,
+    "xa": 6.6,
+    "top20": 5.6,
+    "helyezes": -5.1
+  },
+  "M1_hatas_szazalek": {
+    "meccs": -1.0,
+    "npg": 5.2,
+    "golpassz": -0.9,
+    "npxg": 2.4,
+    "xa": 15.0
+  },
+  "M3_p": {
+    "Intercept": 0.0,
+    "C(szezon)[T.2023/24]": 0.0919,
+    "C(szezon)[T.2024/25]": 0.5569,
+    "C(szezon)[T.2025/26]": 0.0018,
+    "meccs": 0.2453,
+    "npg": 0.0,
+    "golpassz": 0.2627,
+    "npxg": 0.3821,
+    "xa": 0.0002,
+    "kor": 0.0,
+    "kor2": 0.0,
+    "top20": 0.3188,
+    "helyezes": 0.0
+  },
+  "kor_csucs": 22.6,
+  "palyan_F": {
+    "F": 48.95,
+    "p": 3.4080283336551675e-33
+  },
+  "kivul_F": {
+    "F": 162.58,
+    "p": 2.0336739214966766e-62
+  },
+  "M3_szezon_szazalek": {
+    "C(szezon)[T.2023/24]": -9.3,
+    "C(szezon)[T.2024/25]": 2.8,
+    "C(szezon)[T.2025/26]": 18.0
+  },
+  "validalas": {
+    "n": 295,
+    "kiesett": 16,
+    "kiesettek_atl_rez": -0.24,
+    "b_rez": -0.25,
+    "p": 0.000136385856769784,
+    "harmadok_szazalek": {
+      "Alulárazott harmad": -2.2,
+      "Középső harmad": -15.4,
+      "Túlárazott harmad": -23.2
+    },
+    "harmadok_szazalek_szamtani": {
+      "Alulárazott harmad": 8.2,
+      "Középső harmad": -8.2,
+      "Túlárazott harmad": -16.1
+    },
+    "teljes_szazalek": -14.0,
+    "teljes_szazalek_szamtani": -5.3
+  },
+  "validalas_26_alatt": {
+    "n": 143,
+    "b_rez": -0.303,
+    "p": 0.003892609152819156
+  },
+  "validalas_kozos_tag_nelkul": {
+    "b_mostani": 0.77,
+    "b_becsult": 0.389,
+    "p_becsult": 1.438904108979098e-09
+  },
+  "nemzetiseg": [
+    {
+      "Specifikáció": "Alapmodell (M3): FIFA top 20 nemzet",
+      "Együttható": 0.054,
+      "Különbség (%)": 5.6,
+      "p-érték": 0.319,
+      "95% KI (%)": "-5.1 – 17.5",
+      "N": 422
+    },
+    {
+      "Specifikáció": "FIFA top 10 nemzet",
+      "Együttható": 0.042,
+      "Különbség (%)": 4.3,
+      "p-érték": 0.422,
+      "95% KI (%)": "-5.8 – 15.5",
+      "N": 422
+    },
+    {
+      "Specifikáció": "FIFA-helyezés logaritmusa",
+      "Együttható": -0.021,
+      "Különbség (%)": -2.1,
+      "p-érték": 0.33,
+      "95% KI (%)": "-6.2 – 2.2",
+      "N": 422
+    },
+    {
+      "Specifikáció": "Angol játékosok nélkül: top 20",
+      "Együttható": 0.065,
+      "Különbség (%)": 6.7,
+      "p-érték": 0.296,
+      "95% KI (%)": "-5.5 – 20.5",
+      "N": 298
+    },
+    {
+      "Specifikáció": "Erling Haaland nélkül: top 20",
+      "Együttható": 0.066,
+      "Különbség (%)": 6.8,
+      "p-érték": 0.234,
+      "95% KI (%)": "-4.2 – 19.1",
+      "N": 418
+    }
+  ],
+  "nyers_csoportok": {
+    "0": {
+      "n": 136,
+      "median_ertek": 28.0,
+      "npg": 6.46,
+      "xa": 3.9,
+      "helyezes": 11.11,
+      "kor": 26.81
+    },
+    "1": {
+      "n": 286,
+      "median_ertek": 30.0,
+      "npg": 5.9,
+      "xa": 4.19,
+      "helyezes": 9.98,
+      "kor": 26.36
+    }
+  },
+  "szoboszlai_rang": [
+    {
+      "szezon": "2023/24",
+      "ertek_rang": 7,
+      "becsult_rang": 22,
+      "rez_rang": 15,
+      "n": 104,
+      "nagyobb_tobblet_szazalek": 13
+    },
+    {
+      "szezon": "2024/25",
+      "ertek_rang": 7,
+      "becsult_rang": 7,
+      "rez_rang": 47,
+      "n": 102,
+      "nagyobb_tobblet_szazalek": 45
+    },
+    {
+      "szezon": "2025/26",
+      "ertek_rang": 3,
+      "becsult_rang": 7,
+      "rez_rang": 27,
+      "n": 111,
+      "nagyobb_tobblet_szazalek": 23
+    }
+  ],
+  "olcso_idos_vagy_kieso_szazalek": 84,
+  "kor_relativ": {
+    "20": 90.8,
+    "26": 85.3,
+    "30": 46.8,
+    "34": 16.5
+  },
+  "helyezes_median": {
+    "1-4": 65.0,
+    "18-20": 12.0
+  }
+}
