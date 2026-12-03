@@ -46,7 +46,7 @@ megnyitni a parancssort (terminált). A zip az alábbi paranccsal bontható
 ki (Windows, macOS és Linux alatt egyaránt működik, és az ékezetes
 mappanevet is helyesen kezeli):
 
-python -m zipfile -e "Források - adatok.zip" adatok
+python -m zipfile -e "Forrasok.-.adatok.zip" adatok
 
 A kód a szükséges fájlokat egyetlen raw mappában várja. A raw mappa
 létrehozása és a fájlok átmásolása macOS és Linux alatt:
@@ -106,7 +106,7 @@ megírásán, így segítség volt a felhő alapú egységes futtatás.
 2.1 Feltöltés
 
 A /content mappába a következő fájlokat kell feltölteni:
-  - Források - adatok.zip (a Releases oldalról)
+  - Forrasok.-.adatok.zip (a Releases oldalról)
   - 1_adatok.py, 2_elemzes.py, 3_ellenorzes.py
 
 2.2 Előkészítés (egy kódcellában)
